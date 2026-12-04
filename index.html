@@ -1,47 +1,331 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<link rel="stylesheet" type="text/css" href="style.css" />
-<title>ToolSpec Manufacturing Inc.</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ToolSpec Manufacturing Inc. | Tooling • Fixtures • Gauges</title>
+
+<meta name="description" content="ToolSpec Manufacturing Inc. designs and manufactures precision tooling, fixtures, and gauges for automotive and industrial manufacturing.">
+
+<style>
+:root{
+    --charcoal:#36454F;
+    --blue:#87CEEB;
+    --white:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:var(--charcoal);
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+header{
+    padding:25px 0;
+    background:white;
+    border-bottom:1px solid #eaeaea;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:700;
+}
+
+.logo span{
+    color:var(--blue);
+}
+
+.hero{
+    background:linear-gradient(
+        135deg,
+        var(--charcoal) 0%,
+        #25313a 100%
+    );
+    color:white;
+    padding:120px 0;
+}
+
+.hero h1{
+    font-size:3.5rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:700px;
+    font-size:1.25rem;
+    margin-bottom:35px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:15px 30px;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:4px;
+}
+
+.btn-primary{
+    background:var(--blue);
+    color:var(--charcoal);
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+}
+
+.tagline{
+    margin-top:40px;
+    letter-spacing:3px;
+    font-weight:bold;
+}
+
+section{
+    padding:90px 0;
+}
+
+h2{
+    font-size:2.5rem;
+    margin-bottom:25px;
+}
+
+.intro{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    margin-top:50px;
+}
+
+.card{
+    padding:35px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+.card h3{
+    color:var(--charcoal);
+    margin-bottom:15px;
+}
+
+.services{
+    background:#f5f7f8;
+}
+
+.cta{
+    background:var(--charcoal);
+    color:white;
+    text-align:center;
+}
+
+.cta h2{
+    color:white;
+}
+
+footer{
+    padding:40px 0;
+    text-align:center;
+    background:#f5f7f8;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.5rem;
+}
+
+h2{
+    font-size:2rem;
+}
+
+}
+</style>
 </head>
+
 <body>
-    <div id="page">
-		
-        <div id="header">
-        	<h1>ToolSpec Manufacturing Inc.</h1>
-            <h2>Quality Components</h2>
-            
-      </div>
-  <div id="bar">
-        	<div class="link"><a href="#">home</a></div>
-            <div class="link"><a href="#">about</a></div>
-            <div class="link"><a href="#">portfolio</a></div>
-            <div class="link"><a href="#">prices</a></div>
-            <div class="link"><a href="#">products</a></div>
-            <div class="link"><a href="#">faq</a></div>
-            <div class="link"><a href="#">contact</a></div>
-      </div>
-        <div class="contentTitle"><h1>Components</h1></div>
-        <div class="contentText">
-          <p>Components for industry</p>
-          <p>&nbsp;</p>
-          <p>Castings</p>
-          <p>&nbsp;</p>
-          <p>Aluminum Parts</p>
-          <p>&nbsp;</p>
-          <p><a href="index.html">(read more)</a></p>
+
+<header>
+    <div class="container">
+        <div class="logo">
+            Tool<span>Spec</span>
         </div>
-        <div class="contentTitle"><h1>Another Title Goes Here!</h1></div>
-        <div class="contentText">
-          <p>Cast Steel Cpmponents</p>
-          <p>&nbsp;</p>
-          <p><a href="index.html">(read more)</a></p>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+
+        <h1>Engineering Precision Into Production</h1>
+
+        <p>
+            ToolSpec Manufacturing Inc. designs and manufactures
+            precision tooling, fixtures, and gauges for automotive
+            and industrial production environments.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary">
+                Request a Quote
+            </a>
+
+            <a href="#services" class="btn btn-secondary">
+                Our Services
+            </a>
         </div>
-        <div class="contentTitle"><h1>Yet Another?</h1></div>
-        <div class="contentText">More info here</div>  
-      </div>
-      <div id="footer"><a>ToolSpec Manufacturing Inc.</a></div>
-     
+
+        <div class="tagline">
+            TOOLING • FIXTURES • GAUGES
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container intro">
+
+        <h2>Built for Manufacturing Excellence</h2>
+
+        <p>
+            ToolSpec Manufacturing Inc. develops tooling,
+            fixtures, and gauging solutions that improve
+            quality, repeatability, and production efficiency.
+            From prototype support to high-volume manufacturing,
+            our solutions are engineered for real-world production
+            environments.
+        </p>
+
+    </div>
+</section>
+
+<section class="services" id="services">
+    <div class="container">
+
+        <h2 style="text-align:center;">
+            Core Capabilities
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Tooling</h3>
+                <p>
+                    Custom tooling solutions engineered
+                    for precision, durability, and
+                    long-term production performance.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Fixtures</h3>
+                <p>
+                    Production, assembly, welding,
+                    and checking fixtures designed
+                    to improve repeatability.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Gauges</h3>
+                <p>
+                    Precision inspection and
+                    validation systems supporting
+                    quality assurance processes.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2 style="text-align:center;">
+            Industries Served
+        </h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Automotive</h3>
+                <p>
+                    OEM, Tier 1, and Tier 2 suppliers.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Industrial Manufacturing</h3>
+                <p>
+                    Precision solutions for production environments.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Heavy Equipment</h3>
+                <p>
+                    Durable tooling and fixture systems
+                    built for demanding applications.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section class="cta" id="contact">
+
+    <div class="container">
+
+        <h2>
+            Ready to Discuss Your Next Project?
+        </h2>
+
+        <p style="margin-bottom:25px;">
+            Contact ToolSpec Manufacturing Inc. for tooling,
+            fixture, and gauge solutions engineered
+            for manufacturing success.
+        </p>
+
+        <a href="mailto:info@toolspecmfg.com" class="btn btn-primary">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    <div class="container">
+
+        <strong>ToolSpec Manufacturing Inc.</strong><br>
+        TOOLING • FIXTURES • GAUGES
+
+    </div>
+</footer>
+
 </body>
 </html>
