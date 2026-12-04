@@ -51,9 +51,35 @@ header {
     border-bottom: 1px solid #E5E9EC;
 }
 
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
 .logo {
     display: block;
     width: min(100%, 460px);
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.site-nav a {
+    color: var(--charcoal);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-nav a:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--blue);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
 }
 
 .logo img,
@@ -210,6 +236,16 @@ footer {
     color: #4F5C64;
 }
 
+.card-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: var(--charcoal);
+    font-weight: 700;
+    text-decoration-color: var(--blue);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
 .cta {
     color: var(--white);
     background: var(--charcoal);
@@ -238,6 +274,19 @@ footer {
 @media (max-width: 600px) {
     header {
         padding: 16px 0;
+    }
+
+    .header-content {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        width: min(100%, 300px);
+    }
+
+    .site-nav {
+        gap: 20px;
     }
 
     .hero-buttons {
@@ -272,10 +321,14 @@ footer {
 <body>
 
 <header>
-    <div class="container">
+    <div class="container header-content">
         <a class="logo" href="#top" aria-label="ToolSpec Manufacturing Inc. home">
             <img src="assets/toolspec-horizontal.png" width="875" height="239" alt="ToolSpec Manufacturing Inc.">
         </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
     </div>
 </header>
 
@@ -358,6 +411,15 @@ footer {
                     validation systems supporting
                     quality assurance processes.
                 </p>
+            </div>
+
+            <div class="card">
+                <h3>Cooling Fixtures</h3>
+                <p>
+                    Fixture designs with multiple clamping stations
+                    and integrated cooling lines for production use.
+                </p>
+                <a class="card-link" href="projects.html">View cooling fixture project</a>
             </div>
 
         </div>
