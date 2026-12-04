@@ -6,160 +6,265 @@
 <title>ToolSpec Manufacturing Inc. | Tooling • Fixtures • Gauges</title>
 
 <meta name="description" content="ToolSpec Manufacturing Inc. designs and manufactures precision tooling, fixtures, and gauges for automotive and industrial manufacturing.">
+<meta name="theme-color" content="#36454F">
+<link rel="icon" type="image/png" sizes="256x256" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-:root{
-    --charcoal:#36454F;
-    --blue:#87CEEB;
-    --white:#ffffff;
+:root {
+    color-scheme: light;
+    --charcoal: #36454F;
+    --blue: #87CEEB;
+    --white: #FFFFFF;
+    --surface: #F5F7F8;
+    --font-body: Montserrat, Eurostile, Arial, sans-serif;
+    --font-display: "Eurostile Extended", Eurostile, Montserrat, Arial, sans-serif;
 }
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
-body{
-    font-family:Arial, Helvetica, sans-serif;
-    color:var(--charcoal);
-    line-height:1.6;
+html {
+    scroll-behavior: smooth;
 }
 
-.container{
-    width:90%;
-    max-width:1200px;
-    margin:auto;
+body {
+    color: var(--charcoal);
+    font-family: var(--font-body);
+    line-height: 1.7;
 }
 
-header{
-    padding:25px 0;
-    background:white;
-    border-bottom:1px solid #eaeaea;
+.container {
+    width: min(90%, 1200px);
+    margin: 0 auto;
 }
 
-.logo{
-    font-size:2rem;
-    font-weight:700;
+header {
+    padding: 20px 0;
+    background: var(--white);
+    border-bottom: 1px solid #E5E9EC;
 }
 
-.logo span{
-    color:var(--blue);
+.logo {
+    display: block;
+    width: min(100%, 460px);
 }
 
-.hero{
-    background:linear-gradient(
-        135deg,
-        var(--charcoal) 0%,
-        #25313a 100%
-    );
-    color:white;
-    padding:120px 0;
+.logo img,
+.footer-logo {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
-.hero h1{
-    font-size:3.5rem;
-    margin-bottom:20px;
+.hero {
+    overflow: hidden;
+    padding: clamp(80px, 11vw, 140px) 0;
+    color: var(--white);
+    background:
+        radial-gradient(ellipse at 92% 10%, rgb(135 206 235 / 16%), transparent 32%),
+        linear-gradient(135deg, var(--charcoal), #25313A);
 }
 
-.hero p{
-    max-width:700px;
-    font-size:1.25rem;
-    margin-bottom:35px;
+.eyebrow {
+    margin-bottom: 18px;
+    color: var(--blue);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
 }
 
-.hero-buttons{
-    display:flex;
-    gap:15px;
-    flex-wrap:wrap;
+.hero h1 {
+    max-width: 860px;
+    margin-bottom: 22px;
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: 0.015em;
+    line-height: 1.12;
 }
 
-.btn{
-    padding:15px 30px;
-    text-decoration:none;
-    font-weight:bold;
-    border-radius:4px;
+.hero p:not(.eyebrow) {
+    max-width: 720px;
+    margin-bottom: 36px;
+    font-size: clamp(1rem, 2vw, 1.2rem);
 }
 
-.btn-primary{
-    background:var(--blue);
-    color:var(--charcoal);
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
 }
 
-.btn-secondary{
-    border:2px solid white;
-    color:white;
+.btn {
+    display: inline-flex;
+    min-height: 50px;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 25px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 160ms ease, color 160ms ease, border-color 160ms ease;
 }
 
-.tagline{
-    margin-top:40px;
-    letter-spacing:3px;
-    font-weight:bold;
+.btn-primary {
+    color: var(--charcoal);
+    background: var(--blue);
 }
 
-section{
-    padding:90px 0;
+.btn-primary:hover {
+    background: #A5DDF2;
 }
 
-h2{
-    font-size:2.5rem;
-    margin-bottom:25px;
+.btn-secondary {
+    border-color: var(--white);
+    color: var(--white);
 }
 
-.intro{
-    text-align:center;
-    max-width:800px;
-    margin:auto;
+.btn-secondary:hover {
+    color: var(--charcoal);
+    background: var(--white);
 }
 
-.cards{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:30px;
-    margin-top:50px;
+.btn:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 4px;
 }
 
-.card{
-    padding:35px;
-    border:1px solid #ddd;
-    border-radius:8px;
+.tagline {
+    display: inline-block;
+    margin-top: 40px;
+    padding-top: 12px;
+    border-top: 2px solid var(--blue);
+    font-size: 0.9rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
 }
 
-.card h3{
-    color:var(--charcoal);
-    margin-bottom:15px;
+section {
+    padding: clamp(64px, 8vw, 96px) 0;
 }
 
-.services{
-    background:#f5f7f8;
+h2,
+.card h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    letter-spacing: 0.01em;
 }
 
-.cta{
-    background:var(--charcoal);
-    color:white;
-    text-align:center;
+h2 {
+    margin-bottom: 22px;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.2;
 }
 
-.cta h2{
-    color:white;
+.intro {
+    max-width: 800px;
+    text-align: center;
 }
 
-footer{
-    padding:40px 0;
-    text-align:center;
-    background:#f5f7f8;
+.intro p {
+    color: #4F5C64;
 }
 
-@media(max-width:768px){
-
-.hero h1{
-    font-size:2.5rem;
+.services,
+footer {
+    background: var(--surface);
 }
 
-h2{
-    font-size:2rem;
+.section-title {
+    text-align: center;
 }
 
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 24px;
+    margin-top: 42px;
+}
+
+.card {
+    padding: 30px;
+    border: 1px solid #DDE3E7;
+    border-top: 4px solid var(--blue);
+    border-radius: 6px;
+    background: var(--white);
+}
+
+.card h3 {
+    margin-bottom: 12px;
+    font-size: 1.35rem;
+}
+
+.card p {
+    color: #4F5C64;
+}
+
+.cta {
+    color: var(--white);
+    background: var(--charcoal);
+    text-align: center;
+}
+
+.cta h2 {
+    color: var(--white);
+}
+
+.cta p {
+    max-width: 760px;
+    margin: 0 auto 25px;
+}
+
+footer {
+    padding: 36px 0;
+    text-align: center;
+}
+
+.footer-logo {
+    width: min(100%, 320px);
+    margin: 0 auto 12px;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 16px 0;
+    }
+
+    .hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .tagline {
+        font-size: 0.76rem;
+        letter-spacing: 0.13em;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+    }
 }
 </style>
 </head>
@@ -168,15 +273,17 @@ h2{
 
 <header>
     <div class="container">
-        <div class="logo">
-            Tool<span>Spec</span>
-        </div>
+        <a class="logo" href="#top" aria-label="ToolSpec Manufacturing Inc. home">
+            <img src="assets/toolspec-horizontal.png" width="875" height="239" alt="ToolSpec Manufacturing Inc.">
+        </a>
     </div>
 </header>
 
+<main id="top">
 <section class="hero">
     <div class="container">
 
+        <p class="eyebrow">Precision tooling for a brighter tomorrow</p>
         <h1>Engineering Precision Into Production</h1>
 
         <p>
@@ -222,9 +329,7 @@ h2{
 <section class="services" id="services">
     <div class="container">
 
-        <h2 style="text-align:center;">
-            Core Capabilities
-        </h2>
+        <h2 class="section-title">Core Capabilities</h2>
 
         <div class="cards">
 
@@ -263,9 +368,7 @@ h2{
 <section>
     <div class="container">
 
-        <h2 style="text-align:center;">
-            Industries Served
-        </h2>
+        <h2 class="section-title">Industries Served</h2>
 
         <div class="cards">
 
@@ -317,13 +420,12 @@ h2{
     </div>
 
 </section>
+</main>
 
 <footer>
     <div class="container">
-
-        <strong>ToolSpec Manufacturing Inc.</strong><br>
-        TOOLING • FIXTURES • GAUGES
-
+        <img class="footer-logo" src="assets/toolspec-horizontal.png" width="875" height="239" alt="ToolSpec Manufacturing Inc.">
+        <p>Tooling &bull; Fixtures &bull; Gauges</p>
     </div>
 </footer>
 
