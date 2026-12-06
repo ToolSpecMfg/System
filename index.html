@@ -261,6 +261,28 @@ footer {
     margin: 0 auto 25px;
 }
 
+.brand-strip {
+    position: relative;
+    min-height: 280px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    background:
+        linear-gradient(90deg, rgb(54 69 79 / 94%), rgb(54 69 79 / 35%) 65%, rgb(54 69 79 / 10%)),
+        url("assets/brand/id-tag-design.png") 55% 58% / 160% auto no-repeat;
+}
+
+.brand-strip-content {
+    width: 100%;
+    padding: 12px 0 18px;
+    color: var(--white);
+}
+
+.brand-strip-content h2 {
+    margin: 0;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
 footer {
     padding: 36px 0;
     text-align: center;
@@ -274,6 +296,16 @@ footer {
 @media (max-width: 600px) {
     header {
         padding: 16px 0;
+    }
+
+    .brand-strip {
+        min-height: 230px;
+        background-position: 58% 58%;
+        background-size: 200% auto;
+    }
+
+    .brand-strip-content {
+        padding: 10px 0 14px;
     }
 
     .header-content {
@@ -336,7 +368,7 @@ footer {
 <section class="hero">
     <div class="container">
 
-        <p class="eyebrow">Precision tooling for a brighter tomorrow</p>
+        <p class="eyebrow">Tooling designed for the shop floor</p>
         <h1>Engineering Precision Into Production</h1>
 
         <p>
@@ -483,6 +515,12 @@ footer {
 
 </section>
 </main>
+
+<section class="brand-strip" aria-label="ToolSpec tool identification design">
+    <div class="container brand-strip-content">
+        <h2>Designed for the Shop Floor</h2>
+    </div>
+</section>
 
 <footer>
     <div class="container">
