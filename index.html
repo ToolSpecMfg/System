@@ -263,13 +263,17 @@ footer {
 
 .brand-strip {
     position: relative;
-    min-height: 280px;
+    min-height: clamp(360px, 34vw, 520px);
     display: flex;
     align-items: flex-end;
     overflow: hidden;
-    background:
+    background-color: var(--charcoal);
+    background-image:
         linear-gradient(90deg, rgb(54 69 79 / 94%), rgb(54 69 79 / 35%) 65%, rgb(54 69 79 / 10%)),
-        url("assets/brand/id-tag-design.png") 55% 58% / 160% auto no-repeat;
+        url("assets/brand/id-tag-design.png");
+    background-position: 0 0, center center;
+    background-size: auto, min(100vw, 1600px) auto;
+    background-repeat: no-repeat;
 }
 
 .brand-strip-content {
@@ -299,9 +303,9 @@ footer {
     }
 
     .brand-strip {
-        min-height: 230px;
-        background-position: 58% 58%;
-        background-size: 200% auto;
+        min-height: 260px;
+        background-position: 0 0, center center;
+        background-size: auto, 100% auto;
     }
 
     .brand-strip-content {
